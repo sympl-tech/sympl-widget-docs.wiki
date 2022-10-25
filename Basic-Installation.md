@@ -1,5 +1,5 @@
 # Basic Installation
-Sympl Ecommerce widget is built with custom web components technology so whoever frontend technology you are using in your e-commerce site you can integrate our widget in two easy steps:
+Sympl Ecommerce widget is built with custom web components technology so whatever frontend technology you are using in your e-commerce site you can integrate our widget in two easy steps:
 
 ## 1. Adding the widget script in your site
 add a script tag in your site head tag or in a specific page like this
