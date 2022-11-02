@@ -30,7 +30,7 @@ and and you are all set!
 you pass your store code and the product and product.price liquid objects to the component attributes so that it computes the installments value of the product and handles product variants' prices. And your store code
 
 ```js
-<div style="<!-- any extra styling you wish to add -->">
+<div style="">
   <sympl-widget
     productprice="{{ product.price | money_without_currency }}"
     product="{{ product | json | base64_encode }}"
@@ -45,7 +45,7 @@ here is what is going on in the code above:
 - you pass the product price value to `productprice` attribute via `product.price` shopify object and format it using `money_without_currency` filter. the widget will use this value to calculate the installments value / tenure
 - you pass the shopify product object formatted as a base64 JSON using `product="{{ product | json | base64_encode }"`, this will allow the widget to calculate the installments for each product variant when the user switched between product variant option or when he navigates to a product variant directly from browser URL.
 
-[[/images/shopify-variant.gif|sympl widget]]
+[[/images/shopifyVariant.gif|sympl widget]]
 
 ### Attributes
 
