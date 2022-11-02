@@ -17,7 +17,7 @@ In order to integrate Sympl Widget in your Shopify shop, you need both:
 
 Add this script tag inside the Head of your `theme.liquid` file
 
-<script src="https://assets.sympl.ai/widgets/ecom-prod-dtls/widget.min.js" defer></script>
+`<script src="https://assets.sympl.ai/widgets/ecom-prod-dtls/widget.min.js" defer></script>`
 
 Alternatively, You can add the script inside the liquid file inside the section or snippet you need only to show the widget.
 
