@@ -41,7 +41,7 @@ you pass your store code and the product and product.price liquid objects to the
 
 here is what is going on in the code above:
 
-- you pass your **store code** value to `storecode` attribute, it should be something like this "STR-XXX" where XXX is replaced by digits. this will allow the widget to get your store tenures at Sympl.
+- you pass your **store code** value to `storecode` attribute, it should be something like this "STR-XXX" where XXX is replaced by digits.
 - you pass the **product price** value to `productprice` attribute via `product.price` shopify object and format it using `money_without_currency` filter. the widget will use this value to calculate the installments value / tenure
 - you pass the **shopify product object** formatted as a **base64 JSON string** using `product="{{ product | json | base64_encode }"`, this will allow the widget to calculate the installments for each product variant when the user switched between product variant option or when he navigates to a product variant directly from browser URL.
 
