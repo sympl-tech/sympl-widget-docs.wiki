@@ -16,5 +16,12 @@ you pass your product price value to `productprice` attribute and your store cod
 
 | Attribute name  | type | usage
 | ------------- | ------------- | ----
-| `productprice` | number \| string | pass your product price in number or string format ex: `1000`, `999.99`
+| `productprice` | number | string | pass your product price in number or string format ex: `1000`, `999.99`
 | `storecode` | string  | your store code should look something like this ex: `STR-123`
+
+# Cart Variant
+sympl widget isn't exclusive to product pages, in fact, you can use it anywhere on your site; cart drawer, cart page, bundle page, etc..
+in those pages, you might want the widget to show a more simple message that feels right. to do so just set `isCart` to `true` and pass the cart amount to `productPrice`.
+```html
+<sympl-widget productprice="{{productPrice}}" storecode="STR-xxx" isCart="true"></sympl-widget>
+``` 
