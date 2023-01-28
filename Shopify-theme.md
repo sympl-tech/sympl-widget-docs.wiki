@@ -56,4 +56,4 @@ here is what is going on in the code above:
 | `product`      | string           | shopify product object formatted as JSON and encoded using base64 encoding |
 
 ## Read more:
-- **[using sympl widget cart variant](shopify-theme)**
+- **[using sympl widget cart variant](Basic-Installation#cart-variant)**
