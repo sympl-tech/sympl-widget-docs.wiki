@@ -22,7 +22,7 @@ you pass your product price value to `productprice` attribute and your store cod
 # Cart Variant
 sympl widget isn't exclusive to product pages, in fact, you can use it anywhere on your site; cart drawer, cart page, bundle page, etc..
 
-in those pages, you might want the widget to show a more simple message that feels right. to do so just set `isCart` to `true` and pass the cart amount to `productPrice`.
+in those pages, you can make use of cart variant that shows a different message that fits in those scenarios, to do so just set `isCart` to `true` and pass the cart amount to `productPrice`.
 ```html
 <sympl-widget productprice="{{cartTotalAmount}}" storecode="STR-xxx" isCart="true"></sympl-widget>
 ``` 
