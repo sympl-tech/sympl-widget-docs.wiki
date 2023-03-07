@@ -9,7 +9,7 @@ This document demonstrates how to integrate Sympl Widget into your WooCommerce s
 In order to integrate Sympl Widget in your WooCommerce shop, you need:
 
 - Access to the WordPress admin of your shop with the ability to install plugins.
-- Download this [JSON File](https://drive.google.com/file/d/1PEwgmk4ttvJPTOc-qg_MB9idUG-xjwW2/view?usp=share_link), which will be used with a plugin to install the Sympl widget on your shop.
+- Download this [JSON File](https://drive.google.com/file/d/16eEb3IUEcQQ7Hddl65GDYJQDBA2pE0ed/view?usp=share_link), which will be used with a plugin to install the Sympl widget on your shop.
 - your store code which can be acquired from your business partner at Sympl.
 
 ## Integration Steps
