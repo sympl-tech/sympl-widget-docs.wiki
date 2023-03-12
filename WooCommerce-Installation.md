@@ -66,4 +66,7 @@ Replace the 3 digits with the value acquired from your business partner at Sympl
 
 <img width="855" alt="image2" src="https://user-images.githubusercontent.com/19143624/223453828-f00b5fa1-9dce-4e1d-9c44-3d0b4d8f3a63.png">
 
+## show widget in cart page
+sympl widget isn't exclusive to product pages, in fact, you can use it anywhere on your site; cart drawer, cart page, bundle page, etc..
 
+in those pages, you can make use of cart variant that shows a different message that fits in those scenarios, to do so repeat the above steps from step 6 to step 12 with this [JSON File](https://drive.google.com/file/d/1MLVULYiBHyEbUGXLiguOuNzWimzAuk4_/view?usp=share_link)
