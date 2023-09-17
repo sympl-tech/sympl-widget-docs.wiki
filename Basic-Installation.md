@@ -18,6 +18,10 @@ you pass your product price value to `productprice` attribute and your store cod
 | ------------- | ------------- | ----
 | `productprice` | number | string | pass your product price in number or string format ex: `1000`, `999.99`
 | `storecode` | string  | your store code should look something like this ex: `STR-123`
+| `lang` | string  | set the default widget language to 'en' or 'an'
+
+# Widget Language
+sympl widget by default reads the `lang` and `dir` properties found on the HTML tag on the page it's embedded in. and matches the lang or the dir found. if you want to control the language of the widget directly, use the `lang` property documented above.
 
 # Cart Variant
 sympl widget isn't exclusive to product pages, in fact, you can use it anywhere on your site; cart drawer, cart page, bundle page, etc..
