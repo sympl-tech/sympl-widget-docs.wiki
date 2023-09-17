@@ -57,6 +57,7 @@ here is what is going on in the code above:
 | `productprice` | number \| string | pass your product price in number or string format ex: `1000`, `999.99`    |
 | `storecode`    | string           | your store code should look something like this ex: `STR-123`              |
 | `product`      | string           | shopify product object formatted as JSON and encoded using base64 encoding |
+| `lang`      | string           | set the default widget language to 'en' or 'an' |
 
 ## Read more:
 - **[using sympl widget cart variant](Basic-Installation#cart-variant)**
