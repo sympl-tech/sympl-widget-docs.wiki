@@ -59,5 +59,12 @@ here is what is going on in the code above:
 | `product`      | string           | shopify product object formatted as JSON and encoded using base64 encoding |
 | `lang`      | string           | set the default widget language to 'en' or 'an' |
 
-## Read more:
-- **[using sympl widget cart variant](Basic-Installation#cart-variant)**
+# Cart Variant
+sympl widget isn't exclusive to product pages, in fact, you can use it anywhere on your site; cart drawer, cart page, bundle page, etc..
+
+in those pages, you can make use of cart variant that shows a different message that fits in those scenarios, to do so just set `isCart` to `true` and pass the cart amount to `productPrice`.
+```html
+<div>
+  <sympl-widget productprice="{{cart.total_price | money_without_currency}}" storecode="STR-xxx" isCart="true"></sympl-widget>
+</div>
+``` 
