@@ -29,6 +29,6 @@ sympl widget isn't exclusive to product pages, in fact, you can use it anywhere 
 in those pages, you can make use of cart variant that shows a different message that fits in those scenarios, to do so just set `isCart` to `true` and pass the cart amount to `productPrice`.
 ```html
 <div>
-<sympl-widget productprice="{{cart.total_price | money_without_currency}}" storecode="STR-xxx" isCart="true"></sympl-widget>
+  <sympl-widget productprice="{{cartTotalAmount}}" storecode="STR-xxx" isCart="true"></sympl-widget>
 </div>
 ``` 
